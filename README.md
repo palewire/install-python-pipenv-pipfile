@@ -21,12 +21,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Install Python, pipenv and Pipfile packages
-        uses: palewire/install-python-pipenv-pipfile@v4
+        uses: palewire/install-python-pipenv-pipfile
         with:
-          python-version: 3.11
+          python-version: 3.14
 
       - name: Do my thing
         run: make
